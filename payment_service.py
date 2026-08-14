@@ -10,4 +10,4 @@ def process_payment(user_id, amount):
 
     print(result.fetchall())
 
-    return amount
+ return amount
